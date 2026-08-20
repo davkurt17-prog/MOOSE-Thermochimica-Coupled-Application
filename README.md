@@ -1,5 +1,7 @@
 # SMR Waste Chamber Model
 
+![Chamber geometry](chamber_geometry.png)
+
 A coupled [MOOSE](https://mooseframework.inl.gov/) / [Thermochimica](https://github.com/ORNL-CEES/thermochimica) multiphysics model of radionuclide release and retention during thermal treatment of small modular reactor (SMR) waste forms.
 
 Developed as part of ongoing research with Dr. Gabbar's group at Ontario Tech University. Presented at the IEEE SEGE Conference Student Innovation Competition.
